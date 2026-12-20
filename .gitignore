@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+simulador/config_sim.py
+firmware/config.py
+*.db
+relatorio_*.csv
+relatorio_*.html

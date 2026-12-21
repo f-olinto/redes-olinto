@@ -1,3 +1,10 @@
+Netsonda - Monitoramento de rede com BitDoglab
+
+Aluno: Felipe Pinheiro Medeiros Olinto
+Redes de computadores IFRN 2026.2
+
+
+
 Protocolos JSON 
     1- Autenticação da (Sonda -> Servidor):
         {"tipo": "hello", "sonda": "lab1", "token": "SEU_TOKEN_AQUI", "versao": "sim-1.0"}
@@ -18,8 +25,9 @@ Protocolos JSON
         }
 
         Resposta: {"tipo": "ack", "alvo": "web_teste"}
-        netsonda/
-├── .env.example              # modelo de variáveis (sem senhas reais)
+
+ 
+── .env.example              # modelo de variáveis (sem senhas reais)
 ├── .gitignore                # ignora .env, config_sim.py, config.py, *.db, .venv/
 ├── requirements.txt          # flask, requests (para API, bot e script)
 ├── README.md                 # arquitetura, protocolo, execução e aviso de uso de IA

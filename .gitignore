@@ -7,3 +7,5 @@ firmware/config.py
 *.db
 relatorio_*.csv
 relatorio_*.html
+*.db-wal
+*.db-shm

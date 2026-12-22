@@ -1,8 +1,3 @@
-"""
-Servidor TCP concorrente mínimo (Passo 2) para validar o simulador e o protocolo.
-No Passo 3 você adiciona a gravação no SQLite aqui.
-"""
-
 import json
 import os
 import socket
@@ -11,7 +6,6 @@ import threading
 HOST = "0.0.0.0"
 PORTA = 5000
 
-# Provisório para teste local — na versão final leia de .env ou tabela sondas!
 TOKENS_VALIDOS = {
     "lab1": os.getenv("TOKEN_LAB1", "token-lab1-trocar"),
     "lab2": os.getenv("TOKEN_LAB2", "token-lab2-trocar"),

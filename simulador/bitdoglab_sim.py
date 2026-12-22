@@ -1,13 +1,3 @@
-"""
-Simulador da placa BitDogLab para o projeto NetSonda (IFRN).
-Usa apenas biblioteca padrão do Python para espelhar a lógica em MicroPython.
-
-Comandos no teclado durante a execução:
-  a + Enter -> Botão A (silencia o alarme do buzzer)
-  t + Enter -> Força um ciclo de testes imediato
-  q + Enter -> Encerra o simulador
-"""
-
 import argparse
 import json
 import os

@@ -4,7 +4,7 @@ TOKEN = "token-lab1-trocar"
 SERVIDOR_HOST = "127.0.0.1"
 SERVIDOR_PORTA = 5000
 
-INTERVALO_SEG = 30  # mude para 10 ou 5 durante seus testes rápidos
+INTERVALO_SEG = 30  
 
 # Pelo menos 4 alvos e pelo menos 2 tipos diferentes (tcp, dns, http)
 ALVOS = [

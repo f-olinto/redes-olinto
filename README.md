@@ -26,24 +26,25 @@ Protocolos JSON
 
         Resposta: {"tipo": "ack", "alvo": "web_teste"}
 
+ Segurança e Configuração
  
-── .env.example              # modelo de variáveis (sem senhas reais)
-├── .gitignore                # ignora .env, config_sim.py, config.py, *.db, .venv/
-├── requirements.txt          # flask, requests (para API, bot e script)
-├── README.md                 # arquitetura, protocolo, execução e aviso de uso de IA
-├── simulador/
-│   ├── config_sim.example.py # modelo de configuração da sonda
-│   ├── config_sim.py         # (FORA do Git) seus alvos e token local
-│   └── bitdoglab_sim.py      # placa simulada (pronta abaixo)
-├── firmware/                 # depois você porta o simulador para MicroPython aqui
-│   ├── config.example.py
-│   └── main.py
-├── servidor/
-│   ├── servidor_teste.py     # servidor mínimo para validar o Passo 2 agora
-│   ├── servidor_tcp.py       # servidor TCP concorrente definitivo
-│   ├── db.py                 # camada SQLite (sondas, alvos, medicoes, incidentes)
-│   └── api.py                # API REST em Flask
-├── bot/
-│   └── bot.py                # bot Telegram (long polling + cliente da API REST)
-└── scripts/
-    └── relatorio_24h.py      # script de relatório CSV/HTML pronto para cron
+ Nenhuma senha, token do Telegram ou chave de sonda é versionada no repositório. Os arquivos .env, simulador/config_sim.py, firmware/config.py e *.db estão listados no .gitignore.
+
+    É necessário criar o .env a partir do exemplo e preencher tambem os dados do bot do telegram. Bem como criar a partir do exemplo da 'config_sim.example.py' e 'config.example.py' com os alvos, token, wifi e ip de servidor.
+
+
+    Subindo serviços
+
+    1 - Em dois terminais separados subir:
+    python -m http.server 8080
+    python -m http.server 8081
+
+    2 - Iniciar o Servidor TCP
+    python servidor/servidor_teste.py
+
+    3 - Iniciar o simulador da placa
+
+    python simulador/bitdoglab_sim.py --intervalo 10
+
+    Extra
+        Teste de concorrencia com uma segunda sonda: python simulador/bitdoglab_sim.py --sonda lab2 --token token-lab2-trocar --intervalo 12
